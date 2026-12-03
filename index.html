@@ -1,0 +1,862 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hot N Tasty — Hot Deals &amp; Offers | Karachi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#D92323',
+        'on-brand-red': '#FFFFFF',
+        'golden-yellow': '#FFC640',
+        'on-golden-yellow': '#261A00',
+        'whatsapp-green': '#25D366',
+        'on-whatsapp-green': '#062110',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'dark-primary': '#D92323',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#93000B',
+        'dark-on-primary-container': '#FFDAD6',
+        'dark-secondary': '#FFC640',
+        'dark-on-secondary': '#261A00',
+        'dark-secondary-container': '#5C4300',
+        'dark-on-secondary-container': '#FFDF9F',
+        'dark-error': '#FF5449',
+        'dark-on-error': '#410002',
+        'dark-background': '#0B0B0E',
+        'dark-on-background': '#F5F2F0',
+        'dark-surface': '#0B0B0E',
+        'dark-surface-dim': '#08080A',
+        'dark-surface-bright': '#26262D',
+        'dark-surface-container-lowest': '#070709',
+        'dark-surface-container-low': '#131318',
+        'dark-surface-container': '#1A1A20',
+        'dark-surface-container-high': '#22222A',
+        'dark-surface-container-highest': '#2C2C36',
+        'dark-on-surface': '#F5F2F0',
+        'dark-on-surface-variant': '#C2B9B6',
+        'dark-outline': '#716865',
+        'dark-outline-variant': '#2E2E38',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jost"', 'sans-serif'],
+        'headline': ['"Jost"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700;800&amp;family=Commissioner:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .hero-heading-glow {
+      text-shadow: 0 0 32px rgba(255, 198, 64, 0.45), 0 4px 18px rgba(0, 0, 0, 0.85);
+    }
+    .hero-sub-shadow {
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-surface font-body antialiased selection:bg-brand-red selection:text-on-brand-red">
+  <div class="min-h-[1024px] flex flex-col bg-dark-background pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navbar -->
+    <header class="sticky top-0 z-40 bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Logo on left -->
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 group">
+          <span class="w-10 h-10 rounded-full bg-brand-red text-on-brand-red flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          </span>
+          <span class="font-display text-headline-md text-golden-yellow tracking-tight" data-design-text-token="headline-md">Hot N Tasty</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#top" class="font-label text-label-lg text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#all-deals" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Menu</a>
+          <a href="#deals" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Deals</a>
+          <a href="#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+          <a href="form.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact Us</a>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+            <span data-design-text-token="label-lg">Login</span>
+          </button>
+
+          <!-- Mobile Menu Toggle -->
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:border-golden-yellow">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile Navigation" class="hidden lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="#top" class="py-2 px-3 rounded bg-dark-surface-container text-golden-yellow font-label text-label-lg" data-design-text-token="label-lg">Home</a>
+          <a href="#all-deals" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Menu</a>
+          <a href="#deals" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Deals</a>
+          <a href="#about" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">About</a>
+          <a href="form.html" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Contact Us</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Hero Section (40% overlay, bright appetizing food photo, soft glow behind heading) -->
+      <section class="relative overflow-hidden bg-dark-surface-container-lowest">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe7IORML3SR7U9iMgmNLpBoYa7CWWa5Boow_kxS5lMFt_SAUD1vUUWl8KFPlr7upI5SQlotrJtMuRnAVJxnNMKuyx-kPtqpzPZlt5eQgRSwwX4bwHGIGEUBZpTRx4ySSZN0u7TuLp5-uSY4ou3ntIesbNYBV8GxbVWh2xzquYALH_udLXPmqHjGJJk1Nxh2JtmjNgOPjiIX1QEM0ZTahCEtC1WZzAg_M7rPadOBbXgogchFHgL823vS7NArw" alt="Juicy double smash burger with melted cheddar and crispy golden fries" class="absolute inset-0 w-full h-full object-cover object-center brightness-110 contrast-105 saturate-110">
+        <!-- 40% Dark Overlay -->
+        <div class="absolute inset-0 bg-dark-background/40"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-md md:px-page-margin py-24 md:py-36 flex flex-col items-center text-center gap-gutter-md">
+          <!-- Soft Warm Glow Behind Heading -->
+          <div class="relative flex flex-col items-center gap-gutter-sm rounded-xl bg-dark-background/65 px-gutter-lg py-gutter-lg md:px-12 md:py-gutter-xl">
+            <div class="pointer-events-none absolute -inset-x-6 -inset-y-4 rounded-full bg-golden-yellow/15 blur-2xl" aria-hidden="true"></div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="relative font-display text-display-lg-mobile md:text-display-lg text-golden-yellow text-balance max-w-3xl hero-heading-glow">Hot Deals &amp; Offers</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="relative font-body text-body-lg text-dark-on-surface text-pretty max-w-xl hero-sub-shadow">Limited time discounts - don&#39;t miss out</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Karachi Signature Deals (Deal 01, Deal 02, Deal 03) -->
+      <section id="deals" class="py-16 md:py-section bg-dark-background">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-golden-yellow text-balance" data-design-text-token="headline-lg">Karachi Signature Deals</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Freshly flame-grilled combos ready for pickup or hot delivery across Karachi.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Deal 01 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Deal 01" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVHoG5wJD6thb7UhCIVeYSc8hvFwrYjWSu7Pu1B8R8DCekf5H1PNJQooh_MbKegham-4zp6bKRJLARJX4ilhDcZnovyg2_CCYinfQVFKoOIJl_AWTLKIBEZgho3IHqsdlRzPMauGxB4f-BNxuFK_y0tYv5EFX8e4nnx-ZGQj9NFXJSbV_9XQkYKodCPlOhO0mulcRH9JHvSeaTGl5QmiawcN3oROaOrUbNZZf7bS5cTaXjyXjdbwTwmg" alt="Crispy Zinger Burger from Deal 01" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Deal 01</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 650</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 950</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">1 Crispy Zinger Burger</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Regular Masala Fries</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Chilled Soft Drink (345ml)</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Deal 01&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Deal 02 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Deal 02" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAddWPegsrhrZci4wlZLZ1gzri3gFuEts-ySF-cDObOsSO_hbIWkqr6BBN39I__ySAXfznEP02hG6fLxsNRiMJm3qCqp1yHIuW1z5WSZlRXqU7hwsiu-0NgzrYtjiljdo0VFQA-NZAOY6BxQmgmG8sO4Duw1acjhomzYGqaMXVJUELpi4Ol4SMy5yzPLmDxaQ29_z79IgjSvx5i4IQvm4TME3H6w0YdR9l6lSuprLUXT4tyxrZMh6nwwg" alt="Double Beef Smash Burger from Deal 02" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Deal 02</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 890</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 1,250</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">1 Double Beef Smash Burger</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Loaded Garlic Cheese Fries</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Chilled Soft Drink (345ml)</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Deal 02&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Deal 03 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Deal 03" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdXcVdUcQETCeGTyQwnUddbu3_KNjzTWrLYIL0zJ-SZ2FtQKQwMsRAZ7PWni3d0VC1IFTwoR8qywSzKn7jYt7eka3A-fKEY-d3deQyaqRPLTPf2Qh1Cg0C1VOt7oPp8QfueG7_huT2OhF-Lwx_Jq8FiWEt4LOKE43SMzlewF2LnKtZsytPkK6noEeSKKHMVubQ8UkN5OBbecmIDTg2PK-vJM9gIJfIiyEEHfVs8FMi03fSA5Dt4MDj" alt="Flame-Grilled Peri-Peri Burger from Deal 03" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Deal 03</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 1,150</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 1,550</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">1 Flame Peri-Peri Melt Burger</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">4 Crispy Hot Wings + Fries</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">2 Chilled Soft Drinks (345ml)</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Deal 03&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. All Hot Deals & BBQ Platters -->
+      <section id="all-deals" class="py-16 md:py-section bg-dark-surface-container-lowest border-t border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-golden-yellow text-balance" data-design-text-token="headline-lg">All Hot Deals &amp; BBQ Platters</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-2xl" data-design-text-token="body-md">Save big on burger combos, family BBQ feasts, and charcoal malai boti rolls.</p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter deals by category">
+              <button type="button" onclick="filterDeals(&#39;all&#39;, this)" class="filter-pill px-4 py-2 rounded-full bg-brand-red text-on-brand-red font-label text-label-md transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">All Deals</button>
+              <button type="button" onclick="filterDeals(&#39;burgers&#39;, this)" class="filter-pill px-4 py-2 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-golden-yellow font-label text-label-md transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Burger Combos</button>
+              <button type="button" onclick="filterDeals(&#39;bbq&#39;, this)" class="filter-pill px-4 py-2 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-golden-yellow font-label text-label-md transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">BBQ &amp; Rolls</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Deal 04 -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="burgers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="deal-card relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Deal 04" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC99AuaiNfd8i0EcQ0ps4dzlxhxCPtYRlFkIIvKl1B85WH2N58t694bsD3p6nWT-WneuBuDcW6fw8uFYkxeA7n_uiZDKluA_nOgMlsqc9aYQ71x0F0Q1GOJj8DZZBOu0mYX1pY-TQ4gckx75GrHD0w1TNJXtlVPi_oxX42xJ_GrRhSi2LjYJANpLUWLbv5T1X5SIVpO7-8dBBMhrjrWChDwVxDkUtn9g8N1pBOVUvPYg-tXRQVKqcLKDg" alt="Smoky Swiss Beef Burger from Deal 04" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Deal 04</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 790</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 1,100</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">1 Smoky Swiss Beef Burger</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Crispy Masala Fries</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Chilled Soft Drink (345ml)</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Deal 04&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Deal 05 -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="burgers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="deal-card relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Deal 05" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBE3KIZjrClNjaykQ5ywvYngC4kM1HQ_RzaMKTF57SYEoYVb0AYstutvDN81yeqni6eKljV_Zml0iXiuq-U_5i8IbPa85pQzK0zERWyzUIb7rhd314IANtwV_6gA1-hoh350fVjUjsVsycX-vPkTy3iklHs5t9d3lf4P9pqkgSWkfxGitstnByrwSDkl6KMu2BdUjQrv2XITHZdPePFuKM3ioBULJRWgLUQqYKx2UYhFYAO8T4vr28" alt="Crispy Club Stack Burger from Deal 05" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Deal 05</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 980</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 1,350</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">1 Crispy Club Stack Burger</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">4 Pc Spicy Hot Shots + Fries</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Chilled Soft Drink (345ml)</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Deal 05&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Deal 06 -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="burgers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="deal-card relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Deal 06" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfyxD1fkjmOK1jwpD_K56RNK8UVcbae81Faj7Bbxy3Uef3S_XYfcoHDW4oT0HX4GpObWj7SsmuVFsqvIHjTNL48sNT68fELBaOLn2ZYyCFGbIGSAT4ISuKssA2DhwGi3DC9C6yK2ezzg17gM7a8kkVdFy60nts1W343DHMfdG7mahYMs3GmIkxRgKn-ARZUaSU5Yiiq0ki7S756Gh-uCEkvM2k7vxi5eZS763C0u7WxTmrLKMHWBjF3Q" alt="Golden Crispy Tender Burgers from Deal 06" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Deal 06</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 1,290</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 1,690</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">2 Golden Tender Burgers</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Large Loaded Cheese Fries</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">2 Chilled Soft Drinks (345ml)</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Deal 06&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Family Deal 01 BBQ -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="bbq" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="deal-card relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Family Deal 01 BBQ" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUK8knzo0bype1vRmaHea-HjyRGceB3hiC6nrX6eHCdflUZfTq-OIdyi--iYtMr67J3J11cW4cdhF9hYj3qv_9iCULaywnXDVh4WbiY9_VxPHF5hhNLKS4A3ZRQHMXiZCnLdr514Dj8CZOK-G8_Z5x84PTE9XC8fu0RDYtqM8CHq-jD_oYJkb323dIprazSkR3UWLuuWEuij3SgNivx8WoJJP4-lSTR6Dj77gOz4GUVax6jdyWAUd6KLKyvB8" alt="Family Deal 01 BBQ Feast" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Family Deal 01 BBQ</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 2,850</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 3,450</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">4 Charcoal Chicken Tikka</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">4 Beef Seekh Kebabs + 4 Naan</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">1.5L Soft Drink + Raita</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Family Deal 01 BBQ&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Special BBQ Platter -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="bbq" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="deal-card relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Special BBQ Platter" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuBkMElESVOSlKyrGce6q_dSy1ITw5bZMpphlcf9Mw6Npe8pm8OIU-ADb7XcqLSYaxMRxRPFbamXVbYRvN0n9-Nb4cnFOEuZCJrdNAMcRMENn0Oa-IOumOTykwzPmRsQpdTHlYTLN1J5_k5oy-kqfKYla5dr9ED-7OvIW3EdJnjv4I48LVDcnVCREc8_1vgbB9OjBmsWIc0T8y2_Db7vAcWW8KeTGDhvb5OoplnXnIGOyOItgTh1MCNiI1jKsq" alt="Special BBQ Platter" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Special BBQ Platter</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 2,380</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 2,800</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Malai Boti &amp; Bihari Boti</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">2 Reshmi Seekh Kebabs</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">3 Garlic Naan + Mint Chutney</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Special BBQ Platter&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Chicken Malai Boti Roll -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="bbq" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="deal-card relative h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-golden-yellow">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favourite Chicken Malai Boti Roll" aria-pressed="false" onclick="toggleFavourite(this)" class="fav-btn absolute top-5 right-5 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:text-brand-red hover:border-brand-red focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+
+              <div class="flex justify-center pt-2">
+                <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkIMd-WljPM16iAi7MkSR5gvArzomlvzWhSdD_LW4xzGcwRqC7rrHlZU3u3AAvoAe1stSE5oZviYZ8cOB3nvTWTc9D6dAXwZDAIL_XrtqRBnJboJlAwYuKV1RnkvtRnQx-fYuWm_MjSQuBKaPGa4iNZPmeM5C7kDI4tn74-Tu4Y8iipDrCCeNY3msC1_tbKAY6CpX8-KqI8U-GvEUKMsCxfsRITdu1W9RqU1bFamAmX-s7bNgMkhtq8g" alt="Chicken Malai Boti Paratha Roll" class="w-full h-full object-cover rounded-full">
+                </div>
+              </div>
+
+              <header class="flex flex-col items-center text-center gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-golden-yellow" data-design-text-token="headline-md">Chicken Malai Boti Roll</h3>
+                <div class="flex items-center gap-1 text-golden-yellow" aria-label="Rated 5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-sm pt-1">
+                  <span class="font-headline text-headline-md text-brand-red tabular-nums" data-design-text-token="headline-md">Rs. 300</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">Rs. 420</span>
+                </div>
+              </header>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md uppercase tracking-wider text-dark-on-surface-variant" data-design-text-token="label-md">WHAT&#39;S INCLUDED</span>
+                <ul class="flex flex-col gap-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Charcoal Malai Boti Filling</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Flaky Golden Paratha</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-golden-yellow shrink-0" aria-hidden="true">check_circle</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">House Garlic &amp; Mint Sauce</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="mt-auto pt-gutter-sm">
+                <button type="button" onclick="addToCollection(&#39;Chicken Malai Boti Roll&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                  <span data-design-text-token="label-lg">Add to Collection</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Our Story Section ("Where Flavor Meets Passion") -->
+      <section id="about" class="py-16 md:py-section bg-dark-background border-t border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-lg p-gutter-lg md:p-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+              <!-- Story Copy & CTA -->
+              <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md">
+                <span class="font-label text-label-md uppercase tracking-widest text-dark-on-primary-container" data-design-text-token="label-md">Our Story</span>
+
+                <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-golden-yellow text-balance" data-design-text-token="headline-lg">Where Flavor Meets Passion</h2>
+
+                <p class="font-body text-body-lg text-dark-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">Born in the heart of Karachi, Hot N Tasty has become the city&#39;s beloved destination for late-night cravings, smoky charcoal BBQ, and crisp gourmet burgers. Every skewer, wing, and patty is marinated fresh daily with bold local spices and grilled over live embers for unforgettable taste.</p>
+
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">Whether you are gathering with family in Clifton or grabbing a quick roll in Gulshan, our kitchen serves every order piping hot.</p>
+
+                <div class="pt-gutter-sm">
+                  <!-- COMPONENT: button-with-icon -->
+                  <a href="#deals" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
+                    <span data-design-text-token="label-lg">Start Your Exploration</span>
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Grilled BBQ & Wings Images -->
+              <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+                <figure class="rounded-lg overflow-hidden bg-dark-surface-container border border-dark-outline-variant flex flex-col">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC250jPrypeMQ6l8rJxgC6e01Kig4biixYtXRFp30asVxA_thNp1VlR7s0OIWDM9Ao-dxzivgB_vUmNR0Ehnjoc07b37S2sVXqp2GGfaxONLfa6cJvhsZgWUu0nf7D7SyHaXaAiYuKbROamwIiP8j0M6Sx7EqiRNrnnsubkZWcSfTesfJ3ghcoGW9g7lCHFA4aRDagyrpGSXt127m5VOTcGHosO_dakphJ7QK-bHz_n8ZE_lYGCWM7scQR3" alt="Charcoal grilled Pakistani BBQ skewers and seekh kebabs" class="w-full h-64 object-cover">
+                  <figcaption class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+                    <span class="font-headline text-title-md text-golden-yellow" data-design-text-token="title-md">Live Charcoal BBQ</span>
+                    <span class="material-symbols-outlined text-title-md text-brand-red" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="rounded-lg overflow-hidden bg-dark-surface-container border border-dark-outline-variant flex flex-col">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPVzpDQHdm48FFz6NhfVrgTiWxMi4P8l9oHuJWFwvqPc4tSAxT-Isdit9LHmnlFVqirhYHIxZm3a8hMCbjySbolVMUXUCW0w--Zyg5wGsJ4iOBYmLRUgzNd7XZLCZXPmnJmpSDn_8Y8FucFE_00jLR0bfjihjtqhqQNuxcbxD8gzxjqCF7u5jmlnVYHSWNCebeLL10-IGdHpQTfLjG56ZEj_tLUEfolT8IhHO4KAIORgAtWnxGpu-yVvVjYHw" alt="Spicy glazed crispy chicken wings with sesame seeds" class="w-full h-64 object-cover">
+                  <figcaption class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+                    <span class="font-headline text-title-md text-golden-yellow" data-design-text-token="title-md">Signature Glazed Wings</span>
+                    <span class="material-symbols-outlined text-title-md text-brand-red" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant</span>
+                  </figcaption>
+                </figure>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 5. Footer -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-center sm:text-left">
+        <div class="flex flex-col gap-1">
+          <span class="font-display text-title-lg text-golden-yellow" data-design-text-token="title-lg">Hot N Tasty Karachi</span>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Clifton Block 4 &amp; Gulshan-e-Iqbal · Open Daily 12:00 PM – 2:00 AM</p>
+        </div>
+        <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">© 2026 Hot N Tasty. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Floating Bottom Actions: Cart & WhatsApp -->
+    <div class="fixed bottom-6 right-6 z-50 flex items-center gap-gutter-sm">
+      <button id="cart-fab" type="button" aria-label="Open Cart" class="relative inline-flex items-center justify-center w-14 h-14 rounded-full bg-brand-red text-on-brand-red shadow-lg border border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shopping_cart</span>
+        <span id="cart-badge" class="absolute -top-1 -right-1 min-w-6 h-6 px-1 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">0</span>
+      </button>
+
+      <a href="https://wa.me/923001234567" target="_blank" rel="noopener noreferrer" aria-label="Order on WhatsApp" class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-whatsapp-green text-on-whatsapp-green shadow-lg transition-transform duration-state-change ease-state-change hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.344-5.141-4.547-.141-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.141.172-.313.391-.438.516-.141.141-.297.297-.125.594.172.297.766 1.266 1.641 2.047 1.125 1 2.078 1.313 2.375 1.469.297.141.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.141.281.094 1.75.828 2.047.984.297.141.5.219.578.344.078.125.078.719-.172 1.422z"></path>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Subtle Toast Feedback -->
+    <div id="collection-toast" role="status" aria-live="polite" class="hidden fixed bottom-24 right-6 z-50 px-4 py-3 rounded bg-dark-surface-container-highest text-dark-on-surface border border-golden-yellow shadow-lg font-label text-label-md" data-design-text-token="label-md"></div>
+
+  </div>
+
+  <script>
+    (function () {
+      var cartCount = 0;
+      var cartBadge = document.getElementById('cart-badge');
+      var toast = document.getElementById('collection-toast');
+      var toastTimer = null;
+
+      window.addToCollection = function (dealName) {
+        cartCount += 1;
+        if (cartBadge) {
+          cartBadge.textContent = String(cartCount);
+        }
+        if (toast) {
+          toast.textContent = dealName + ' added to My Collection';
+          toast.classList.remove('hidden');
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toast.classList.add('hidden');
+          }, 2200);
+        }
+      };
+
+      window.toggleFavourite = function (btn) {
+        var isPressed = btn.getAttribute('aria-pressed') === 'true';
+        var next = !isPressed;
+        btn.setAttribute('aria-pressed', String(next));
+        var icon = btn.querySelector('.material-symbols-outlined');
+        if (next) {
+          btn.classList.remove('text-dark-on-surface-variant', 'border-dark-outline-variant');
+          btn.classList.add('bg-brand-red', 'text-on-brand-red', 'border-brand-red');
+          if (icon) icon.style.fontVariationSettings = "'FILL' 1";
+        } else {
+          btn.classList.remove('bg-brand-red', 'text-on-brand-red', 'border-brand-red');
+          btn.classList.add('text-dark-on-surface-variant', 'border-dark-outline-variant');
+          if (icon) icon.style.fontVariationSettings = "'FILL' 0";
+        }
+      };
+
+      window.filterDeals = function (category, clickedBtn) {
+        var pills = document.querySelectorAll('.filter-pill');
+        pills.forEach(function (pill) {
+          pill.classList.remove('bg-brand-red', 'text-on-brand-red');
+          pill.classList.add('bg-dark-surface-container', 'text-dark-on-surface-variant', 'border', 'border-dark-outline-variant');
+        });
+        clickedBtn.classList.remove('bg-dark-surface-container', 'text-dark-on-surface-variant', 'border', 'border-dark-outline-variant');
+        clickedBtn.classList.add('bg-brand-red', 'text-on-brand-red');
+
+        var cards = document.querySelectorAll('.deal-card');
+        cards.forEach(function (card) {
+          if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      };
+
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener('click', function () {
+          var expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+          menuToggle.setAttribute('aria-expanded', String(!expanded));
+          mobileNav.classList.toggle('hidden');
+        });
+      }
+    })();
+  </script>
+
+</body></html>
