@@ -6,11 +6,11 @@ declare(strict_types=1);
  */
 function get_db_connection(): mysqli
 {
-    $host = '127.0.0.1';
-    $port = 3306;
-    $user = 'root';
-    $pass = '';
-    $dbName = 'resturant_db';
+    $host = getenv('DB_HOST') ?: '127.0.0.1';
+    $port = (int)(getenv('DB_PORT') ?: 3306);
+    $user = getenv('DB_USER') ?: 'root';
+    $pass = getenv('DB_PASS') !== false ? (string)getenv('DB_PASS') : '';
+    $dbName = getenv('DB_NAME') ?: 'resturant_db';
 
     mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
     $conn = new mysqli($host, $user, $pass, $dbName, $port);
