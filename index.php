@@ -1,3 +1,8 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/auth.php';
+$activePage = 'home';
+?>
 <!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -127,57 +132,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <body class="bg-dark-background text-dark-on-surface font-body antialiased selection:bg-brand-red selection:text-on-brand-red">
   <div class="min-h-[1024px] flex flex-col bg-dark-background pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- Top Navbar -->
-    <header class="sticky top-0 z-40 bg-dark-surface-container-lowest border-b border-dark-outline-variant">
-      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
-        <!-- Logo on left -->
-        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 group">
-          <span class="w-10 h-10 rounded-full bg-brand-red text-on-brand-red flex items-center justify-center">
-            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
-          </span>
-          <span class="font-display text-headline-md text-golden-yellow tracking-tight" data-design-text-token="headline-md">Hot N Tasty</span>
-        </a>
-
-        <!-- Desktop Navigation -->
-        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
-          <a href="#top" class="font-label text-label-lg text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
-          <a href="#all-deals" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Menu</a>
-          <a href="#deals" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Deals</a>
-          <a href="#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
-          <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact Us</a>
-        </nav>
-
-        <!-- Right Actions -->
-        <div class="flex items-center gap-gutter-sm">
-          <!-- COMPONENT: button-primary -->
-          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
-            <span data-design-text-token="label-lg">Login</span>
-          </button>
-
-          <!-- Mobile Menu Toggle -->
-          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:border-golden-yellow">
-            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Mobile Navigation Drawer -->
-      <nav id="mobile-nav" aria-label="Mobile Navigation" class="hidden lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md">
-        <div class="flex flex-col gap-gutter-sm">
-          <a href="#top" class="py-2 px-3 rounded bg-dark-surface-container text-golden-yellow font-label text-label-lg" data-design-text-token="label-lg">Home</a>
-          <a href="#all-deals" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Menu</a>
-          <a href="#deals" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Deals</a>
-          <a href="#about" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">About</a>
-          <a href="#contact" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Contact Us</a>
-        </div>
-      </nav>
-    </header>
+<?php include __DIR__ . '/navbar.php'; ?>
 
     <main id="top" class="flex-1">
 
       <!-- 1. Hero Section (40% overlay, bright appetizing food photo, soft glow behind heading) -->
       <section class="relative overflow-hidden bg-dark-surface-container-lowest">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe7IORML3SR7U9iMgmNLpBoYa7CWWa5Boow_kxS5lMFt_SAUD1vUUWl8KFPlr7upI5SQlotrJtMuRnAVJxnNMKuyx-kPtqpzPZlt5eQgRSwwX4bwHGIGEUBZpTRx4ySSZN0u7TuLp5-uSY4ou3ntIesbNYBV8GxbVWh2xzquYALH_udLXPmqHjGJJk1Nxh2JtmjNgOPjiIX1QEM0ZTahCEtC1WZzAg_M7rPadOBbXgogchFHgL823vS7NArw" alt="Juicy double smash burger with melted cheddar and crispy golden fries" class="absolute inset-0 w-full h-full object-cover object-center brightness-110 contrast-105 saturate-110">
+        <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=1600&q=80" alt="Juicy double smash burger with melted cheddar and crispy golden fries" class="absolute inset-0 w-full h-full object-cover object-center brightness-110 contrast-105 saturate-110">
         <!-- 40% Dark Overlay -->
         <div class="absolute inset-0 bg-dark-background/40"></div>
 
@@ -214,7 +175,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVHoG5wJD6thb7UhCIVeYSc8hvFwrYjWSu7Pu1B8R8DCekf5H1PNJQooh_MbKegham-4zp6bKRJLARJX4ilhDcZnovyg2_CCYinfQVFKoOIJl_AWTLKIBEZgho3IHqsdlRzPMauGxB4f-BNxuFK_y0tYv5EFX8e4nnx-ZGQj9NFXJSbV_9XQkYKodCPlOhO0mulcRH9JHvSeaTGl5QmiawcN3oROaOrUbNZZf7bS5cTaXjyXjdbwTwmg" alt="Crispy Zinger Burger from Deal 01" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=800&q=80" alt="Crispy Zinger Burger from Deal 01" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -267,7 +228,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAddWPegsrhrZci4wlZLZ1gzri3gFuEts-ySF-cDObOsSO_hbIWkqr6BBN39I__ySAXfznEP02hG6fLxsNRiMJm3qCqp1yHIuW1z5WSZlRXqU7hwsiu-0NgzrYtjiljdo0VFQA-NZAOY6BxQmgmG8sO4Duw1acjhomzYGqaMXVJUELpi4Ol4SMy5yzPLmDxaQ29_z79IgjSvx5i4IQvm4TME3H6w0YdR9l6lSuprLUXT4tyxrZMh6nwwg" alt="Double Beef Smash Burger from Deal 02" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Double Beef Smash Burger from Deal 02" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -320,7 +281,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdXcVdUcQETCeGTyQwnUddbu3_KNjzTWrLYIL0zJ-SZ2FtQKQwMsRAZ7PWni3d0VC1IFTwoR8qywSzKn7jYt7eka3A-fKEY-d3deQyaqRPLTPf2Qh1Cg0C1VOt7oPp8QfueG7_huT2OhF-Lwx_Jq8FiWEt4LOKE43SMzlewF2LnKtZsytPkK6noEeSKKHMVubQ8UkN5OBbecmIDTg2PK-vJM9gIJfIiyEEHfVs8FMi03fSA5Dt4MDj" alt="Flame-Grilled Peri-Peri Burger from Deal 03" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Flame-Grilled Peri-Peri Burger from Deal 03" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -396,7 +357,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC99AuaiNfd8i0EcQ0ps4dzlxhxCPtYRlFkIIvKl1B85WH2N58t694bsD3p6nWT-WneuBuDcW6fw8uFYkxeA7n_uiZDKluA_nOgMlsqc9aYQ71x0F0Q1GOJj8DZZBOu0mYX1pY-TQ4gckx75GrHD0w1TNJXtlVPi_oxX42xJ_GrRhSi2LjYJANpLUWLbv5T1X5SIVpO7-8dBBMhrjrWChDwVxDkUtn9g8N1pBOVUvPYg-tXRQVKqcLKDg" alt="Smoky Swiss Beef Burger from Deal 04" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80" alt="Smoky Swiss Beef Burger from Deal 04" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -449,7 +410,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBE3KIZjrClNjaykQ5ywvYngC4kM1HQ_RzaMKTF57SYEoYVb0AYstutvDN81yeqni6eKljV_Zml0iXiuq-U_5i8IbPa85pQzK0zERWyzUIb7rhd314IANtwV_6gA1-hoh350fVjUjsVsycX-vPkTy3iklHs5t9d3lf4P9pqkgSWkfxGitstnByrwSDkl6KMu2BdUjQrv2XITHZdPePFuKM3ioBULJRWgLUQqYKx2UYhFYAO8T4vr28" alt="Crispy Club Stack Burger from Deal 05" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1502998070258-dc1338445ac2?auto=format&fit=crop&w=800&q=80" alt="Crispy Club Stack Burger from Deal 05" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -502,7 +463,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfyxD1fkjmOK1jwpD_K56RNK8UVcbae81Faj7Bbxy3Uef3S_XYfcoHDW4oT0HX4GpObWj7SsmuVFsqvIHjTNL48sNT68fELBaOLn2ZYyCFGbIGSAT4ISuKssA2DhwGi3DC9C6yK2ezzg17gM7a8kkVdFy60nts1W343DHMfdG7mahYMs3GmIkxRgKn-ARZUaSU5Yiiq0ki7S756Gh-uCEkvM2k7vxi5eZS763C0u7WxTmrLKMHWBjF3Q" alt="Golden Crispy Tender Burgers from Deal 06" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1775522746189-fda804befa9f?auto=format&fit=crop&w=800&q=80" alt="Golden Crispy Tender Burgers from Deal 06" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -555,7 +516,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUK8knzo0bype1vRmaHea-HjyRGceB3hiC6nrX6eHCdflUZfTq-OIdyi--iYtMr67J3J11cW4cdhF9hYj3qv_9iCULaywnXDVh4WbiY9_VxPHF5hhNLKS4A3ZRQHMXiZCnLdr514Dj8CZOK-G8_Z5x84PTE9XC8fu0RDYtqM8CHq-jD_oYJkb323dIprazSkR3UWLuuWEuij3SgNivx8WoJJP4-lSTR6Dj77gOz4GUVax6jdyWAUd6KLKyvB8" alt="Family Deal 01 BBQ Feast" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1529557050046-60c5f1d35ea4?auto=format&fit=crop&w=800&q=80" alt="Family Deal 01 BBQ Feast" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -608,7 +569,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuBkMElESVOSlKyrGce6q_dSy1ITw5bZMpphlcf9Mw6Npe8pm8OIU-ADb7XcqLSYaxMRxRPFbamXVbYRvN0n9-Nb4cnFOEuZCJrdNAMcRMENn0Oa-IOumOTykwzPmRsQpdTHlYTLN1J5_k5oy-kqfKYla5dr9ED-7OvIW3EdJnjv4I48LVDcnVCREc8_1vgbB9OjBmsWIc0T8y2_Db7vAcWW8KeTGDhvb5OoplnXnIGOyOItgTh1MCNiI1jKsq" alt="Special BBQ Platter" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1542367592-8849eb950fd8?auto=format&fit=crop&w=800&q=80" alt="Special BBQ Platter" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -661,7 +622,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="flex justify-center pt-2">
                 <div class="w-40 h-40 rounded-full p-1 bg-dark-surface-container-high border-2 border-golden-yellow/40 overflow-hidden shrink-0">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkIMd-WljPM16iAi7MkSR5gvArzomlvzWhSdD_LW4xzGcwRqC7rrHlZU3u3AAvoAe1stSE5oZviYZ8cOB3nvTWTc9D6dAXwZDAIL_XrtqRBnJboJlAwYuKV1RnkvtRnQx-fYuWm_MjSQuBKaPGa4iNZPmeM5C7kDI4tn74-Tu4Y8iipDrCCeNY3msC1_tbKAY6CpX8-KqI8U-GvEUKMsCxfsRITdu1W9RqU1bFamAmX-s7bNgMkhtq8g" alt="Chicken Malai Boti Paratha Roll" class="w-full h-full object-cover rounded-full">
+                  <img src="https://images.unsplash.com/photo-1719282431565-3b30bb7d2658?auto=format&fit=crop&w=800&q=80" alt="Chicken Malai Boti Paratha Roll" class="w-full h-full object-cover rounded-full">
                 </div>
               </div>
 
@@ -737,7 +698,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <!-- Grilled BBQ & Wings Images -->
               <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
                 <figure class="rounded-lg overflow-hidden bg-dark-surface-container border border-dark-outline-variant flex flex-col">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC250jPrypeMQ6l8rJxgC6e01Kig4biixYtXRFp30asVxA_thNp1VlR7s0OIWDM9Ao-dxzivgB_vUmNR0Ehnjoc07b37S2sVXqp2GGfaxONLfa6cJvhsZgWUu0nf7D7SyHaXaAiYuKbROamwIiP8j0M6Sx7EqiRNrnnsubkZWcSfTesfJ3ghcoGW9g7lCHFA4aRDagyrpGSXt127m5VOTcGHosO_dakphJ7QK-bHz_n8ZE_lYGCWM7scQR3" alt="Charcoal grilled Pakistani BBQ skewers and seekh kebabs" class="w-full h-64 object-cover">
+                  <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80" alt="Charcoal grilled Pakistani BBQ skewers and seekh kebabs" class="w-full h-64 object-cover">
                   <figcaption class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
                     <span class="font-headline text-title-md text-golden-yellow" data-design-text-token="title-md">Live Charcoal BBQ</span>
                     <span class="material-symbols-outlined text-title-md text-brand-red" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
@@ -745,7 +706,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </figure>
 
                 <figure class="rounded-lg overflow-hidden bg-dark-surface-container border border-dark-outline-variant flex flex-col">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPVzpDQHdm48FFz6NhfVrgTiWxMi4P8l9oHuJWFwvqPc4tSAxT-Isdit9LHmnlFVqirhYHIxZm3a8hMCbjySbolVMUXUCW0w--Zyg5wGsJ4iOBYmLRUgzNd7XZLCZXPmnJmpSDn_8Y8FucFE_00jLR0bfjihjtqhqQNuxcbxD8gzxjqCF7u5jmlnVYHSWNCebeLL10-IGdHpQTfLjG56ZEj_tLUEfolT8IhHO4KAIORgAtWnxGpu-yVvVjYHw" alt="Spicy glazed crispy chicken wings with sesame seeds" class="w-full h-64 object-cover">
+                  <img src="https://images.unsplash.com/photo-1549759594-0d842f402b4d?auto=format&fit=crop&w=800&q=80" alt="Spicy glazed crispy chicken wings with sesame seeds" class="w-full h-64 object-cover">
                   <figcaption class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
                     <span class="font-headline text-title-md text-golden-yellow" data-design-text-token="title-md">Signature Glazed Wings</span>
                     <span class="material-symbols-outlined text-title-md text-brand-red" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant</span>
@@ -892,7 +853,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
 
                 <!-- Interactive Contact & Registration Form -->
-                <form id="contact-form" novalidate class="flex flex-col gap-gutter-md">
+                <form id="contact-form" action="submit_contact.php" method="POST" novalidate class="flex flex-col gap-gutter-md">
                   <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
                     <!-- Full Name -->
                     <div class="flex flex-col gap-gutter-xs">
@@ -1156,19 +1117,60 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             return;
           }
 
+          var fullNameVal = document.getElementById('full-name').value.trim();
+          var emailVal = document.getElementById('email').value.trim();
+          var phoneVal = document.getElementById('phone').value.trim();
+          var inquiryVal = document.getElementById('inquiry-type').value;
+          var messageVal = document.getElementById('message').value.trim();
           var weeklyDealsChecked = document.getElementById('weekly-deals').checked;
-          document.getElementById('confirm-name').textContent = document.getElementById('full-name').value.trim();
-          document.getElementById('confirm-email').textContent = document.getElementById('email').value.trim();
-          document.getElementById('confirm-phone').textContent = document.getElementById('phone').value.trim();
-          document.getElementById('confirm-inquiry').textContent = document.getElementById('inquiry-type').value;
-          document.getElementById('confirm-deals').textContent = weeklyDealsChecked
-            ? 'Subscribed — You will receive weekly Karachi deals & VIP offers.'
-            : 'Not subscribed to weekly deals.';
-          document.getElementById('confirm-message').textContent = document.getElementById('message').value.trim();
+          var submitBtn = form.querySelector('button[type="submit"]');
+          if (submitBtn) submitBtn.disabled = true;
 
-          form.classList.add('hidden');
-          confirmation.classList.remove('hidden');
-          confirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          fetch('submit_contact.php', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              fullName: fullNameVal,
+              email: emailVal,
+              phone: phoneVal,
+              inquiryType: inquiryVal,
+              message: messageVal,
+              weeklyDeals: weeklyDealsChecked
+            })
+          })
+            .then(function (res) {
+              return res.json().then(function (data) {
+                return { ok: res.ok, data: data };
+              });
+            })
+            .then(function (result) {
+              if (!result.ok || !result.data || !result.data.success) {
+                var msgErr = (result.data && result.data.error) ? result.data.error : 'Unable to save submission. Please try again.';
+                setFieldError(fields[4], msgErr);
+                return;
+              }
+              document.getElementById('confirm-name').textContent = fullNameVal;
+              document.getElementById('confirm-email').textContent = emailVal;
+              document.getElementById('confirm-phone').textContent = phoneVal;
+              document.getElementById('confirm-inquiry').textContent = inquiryVal;
+              document.getElementById('confirm-deals').textContent = weeklyDealsChecked
+                ? 'Subscribed — You will receive weekly Karachi deals & VIP offers.'
+                : 'Not subscribed to weekly deals.';
+              document.getElementById('confirm-message').textContent = messageVal;
+
+              form.classList.add('hidden');
+              confirmation.classList.remove('hidden');
+              confirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            })
+            .catch(function () {
+              setFieldError(fields[4], 'Could not reach submit_contact.php. Make sure the PHP server is running.');
+            })
+            .finally(function () {
+              if (submitBtn) submitBtn.disabled = false;
+            });
         });
       }
 

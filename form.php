@@ -1,3 +1,8 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/auth.php';
+$activePage = 'contact';
+?>
 <!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -127,51 +132,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <body class="bg-dark-background text-dark-on-surface font-body antialiased selection:bg-brand-red selection:text-on-brand-red">
   <div class="min-h-[1024px] flex flex-col bg-dark-background pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- Top Navbar -->
-    <header class="sticky top-0 z-40 bg-dark-surface-container-lowest border-b border-dark-outline-variant">
-      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
-        <!-- Logo on left -->
-        <a href="index.html#home" class="flex items-center gap-gutter-sm shrink-0 group">
-          <span class="w-10 h-10 rounded-full bg-brand-red text-on-brand-red flex items-center justify-center">
-            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
-          </span>
-          <span class="font-display text-headline-md text-golden-yellow tracking-tight" data-design-text-token="headline-md">Hot N Tasty</span>
-        </a>
-
-        <!-- Desktop Navigation -->
-        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
-          <a href="index.html#home" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
-          <a href="index.html#menu" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Menu</a>
-          <a href="index.html#deals" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Deals</a>
-          <a href="index.html#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
-          <a href="form.html" aria-current="page" class="font-label text-label-lg text-golden-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact Us</a>
-        </nav>
-
-        <!-- Right Actions -->
-        <div class="flex items-center gap-gutter-sm">
-          <!-- COMPONENT: button-primary -->
-          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded bg-brand-red text-on-brand-red font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-yellow active:scale-95">
-            <span data-design-text-token="label-lg">Login</span>
-          </button>
-
-          <!-- Mobile Menu Toggle -->
-          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:border-golden-yellow">
-            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Mobile Navigation Drawer -->
-      <nav id="mobile-nav" aria-label="Mobile Navigation" class="hidden lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md">
-        <div class="flex flex-col gap-gutter-sm">
-          <a href="index.html#home" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Home</a>
-          <a href="index.html#menu" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Menu</a>
-          <a href="index.html#deals" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">Deals</a>
-          <a href="index.html#about" class="py-2 px-3 rounded text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg" data-design-text-token="label-lg">About</a>
-          <a href="form.html" aria-current="page" class="py-2 px-3 rounded bg-dark-surface-container text-golden-yellow font-label text-label-lg" data-design-text-token="label-lg">Contact Us</a>
-        </div>
-      </nav>
-    </header>
+<?php include __DIR__ . '/navbar.php'; ?>
 
     <main class="flex-1">
       <!-- Contact Us & Customer Registration Section -->
@@ -308,7 +269,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
 
                 <!-- Interactive Contact & Registration Form -->
-                <form id="contact-form" novalidate class="flex flex-col gap-gutter-md">
+                <form id="contact-form" action="submit_contact.php" method="POST" novalidate class="flex flex-col gap-gutter-md">
                   <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
                     <!-- Full Name -->
                     <div class="flex flex-col gap-gutter-xs">
@@ -508,19 +469,60 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             return;
           }
 
+          var fullNameVal = document.getElementById('full-name').value.trim();
+          var emailVal = document.getElementById('email').value.trim();
+          var phoneVal = document.getElementById('phone').value.trim();
+          var inquiryVal = document.getElementById('inquiry-type').value;
+          var messageVal = document.getElementById('message').value.trim();
           var weeklyDealsChecked = document.getElementById('weekly-deals').checked;
-          document.getElementById('confirm-name').textContent = document.getElementById('full-name').value.trim();
-          document.getElementById('confirm-email').textContent = document.getElementById('email').value.trim();
-          document.getElementById('confirm-phone').textContent = document.getElementById('phone').value.trim();
-          document.getElementById('confirm-inquiry').textContent = document.getElementById('inquiry-type').value;
-          document.getElementById('confirm-deals').textContent = weeklyDealsChecked
-            ? 'Subscribed — You will receive weekly Karachi deals & VIP offers.'
-            : 'Not subscribed to weekly deals.';
-          document.getElementById('confirm-message').textContent = document.getElementById('message').value.trim();
+          var submitBtn = form.querySelector('button[type="submit"]');
+          if (submitBtn) submitBtn.disabled = true;
 
-          form.classList.add('hidden');
-          confirmation.classList.remove('hidden');
-          confirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          fetch('submit_contact.php', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              fullName: fullNameVal,
+              email: emailVal,
+              phone: phoneVal,
+              inquiryType: inquiryVal,
+              message: messageVal,
+              weeklyDeals: weeklyDealsChecked
+            })
+          })
+            .then(function (res) {
+              return res.json().then(function (data) {
+                return { ok: res.ok, data: data };
+              });
+            })
+            .then(function (result) {
+              if (!result.ok || !result.data || !result.data.success) {
+                var msgErr = (result.data && result.data.error) ? result.data.error : 'Unable to save submission. Please try again.';
+                setFieldError(fields[4], msgErr);
+                return;
+              }
+              document.getElementById('confirm-name').textContent = fullNameVal;
+              document.getElementById('confirm-email').textContent = emailVal;
+              document.getElementById('confirm-phone').textContent = phoneVal;
+              document.getElementById('confirm-inquiry').textContent = inquiryVal;
+              document.getElementById('confirm-deals').textContent = weeklyDealsChecked
+                ? 'Subscribed — You will receive weekly Karachi deals & VIP offers.'
+                : 'Not subscribed to weekly deals.';
+              document.getElementById('confirm-message').textContent = messageVal;
+
+              form.classList.add('hidden');
+              confirmation.classList.remove('hidden');
+              confirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            })
+            .catch(function () {
+              setFieldError(fields[4], 'Could not reach submit_contact.php. Make sure the PHP server is running.');
+            })
+            .finally(function () {
+              if (submitBtn) submitBtn.disabled = false;
+            });
         });
       }
 

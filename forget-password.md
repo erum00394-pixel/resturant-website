@@ -1,0 +1,3 @@
+create me forget password page on user fill email and click button then signup_users.db check user email exists or not if exists give create a link and and chnage password this user on db if not exists give me a message "user not found".
+
+creat a forget password link bellow the login button for if user click that open the page forget password user user put their email and click forget password php search in the table singup-user if found use the google concerned  feature to send a otp of 6 digits to tha email which expire . user put put the otp if match then ask him to choose new password and apdate the table.
